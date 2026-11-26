@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herlinda Putri Pertiwi || Kalkulator Nilai</title>
+  <link rel="icon" href="../portofolio/img/Tiwi.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../portofolio/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <h1>Herlinda Putri Pertiwi</h1>
+      <nav class="menu-laptop">
+        <ul>
+          <li><a href="../portofolio/index.html">Beranda</a></li>
+          <li><a href="../portofolio/proyek.html">Proyek</a></li>
+          <li><a href="../portofolio/kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+      <details class="menu-ponsel">
+        <summary>Menu</summary>
+        <nav>
+          <ul>
+            <li><a href="../portofolio/index.html">Beranda</a></li>
+            <li><a href="../portofolio/proyek.html">Proyek</a></li>
+            <li><a href="../portofolio/kontak.html">Kontak</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="kartu">
+      <h2>Kalkulator Nilai</h2>
+      <p>Masukkan nilai tugas, UTS, dan UAS, lalu tekan tombol Hitung.</p>
+
+      <div style="margin-bottom: 1rem;">
+        <label for="tugas">Nilai Tugas</label><br />
+        <input type="number" id="tugas" min="0" max="100" placeholder="contoh: 85" />
+      </div>
+
+      <div style="margin-bottom: 1rem;">
+        <label for="uts">Nilai UTS</label><br />
+        <input type="number" id="uts" min="0" max="100" placeholder="contoh: 85" />
+      </div>
+
+      <div style="margin-bottom: 1.5rem;">
+        <label for="uas">Nilai UAS</label><br />
+        <input type="number" id="uas" min="0" max="100" placeholder="contoh: 85" />
+      </div>
+
+      <button type="button" id="tombol-hitung">Hitung</button>
+
+      <p id="hasil" style="margin-top: 1.25rem; font-weight: 600;"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Herlinda Putri Pertiwi</p>
+  </footer>
+
+  <script src="js/kalkulator.js" defer></script>
+</body>
+</html>
